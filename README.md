@@ -1,1 +1,1 @@
-# Smart_Pneumatic_Automation_Monitoring_System
+AI-Based Real-Time Movement Classification System using Ultrasonic Sensor
